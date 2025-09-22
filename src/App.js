@@ -12,7 +12,7 @@ function App() {
         <Navbar />
         <div className='ml-0 sm:ml-64 bg-[#080909] h-screen p-3 mt-10'>
       <Routes> 
-        <Route path="/" element={<Upcomingmat heading="Upcoming Matches for Next Week"/>} />
+        <Route path="/" element={<Upcomingmat heading="Upcoming Matches for Next Month"/>} />
         <Route path="/team" element={<Team heading="Teams Perfomance"/>} />
         <Route path="/player" element={<Players heading="Players Perfomance"/>} />
         <Route path="/schedule" element={<Matchschedule heading="Match Schedule" />} />
